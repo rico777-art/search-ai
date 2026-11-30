@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <title>SEARCH AI</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-view="home" aria-label="SEARCH AI home">
+        <span class="brand-mark">S</span><span>SEARCH <b>AI</b></span>
+      </button>
+      <div class="status-dot" title="Service status"><span></span></div>
+    </header>
+
+    <main id="main">
+      <section class="view active" id="home-view">
+        <div class="hero">
+          <span class="eyebrow">Universal intelligence</span>
+          <h1>What will you discover?</h1>
+          <form class="search-box" id="hero-search">
+            <input name="q" autocomplete="off" placeholder="Search web, media, Telegram..." aria-label="Search">
+            <button type="submit" aria-label="Search">↗</button>
+          </form>
+        </div>
+        <div class="section-heading"><h2>Explore</h2></div>
+        <div class="category-grid" id="category-grid"></div>
+        <div class="section-heading"><h2>Popular now</h2></div>
+        <div class="chips" id="popular-searches"></div>
+      </section>
+
+      <section class="view" id="search-view">
+        <div class="page-heading"><div><span class="eyebrow">Discovery</span><h1>Search</h1></div></div>
+        <form class="search-box compact" id="search-form">
+          <input name="q" autocomplete="off" placeholder="Search anything..." aria-label="Search">
+          <button type="submit" aria-label="Search">↗</button>
+        </form>
+        <div class="filters" id="category-filters"></div>
+        <div class="provider-status" id="provider-status"></div>
+        <div class="results-grid" id="results"></div>
+      </section>
+
+      <section class="view" id="chat-view">
+        <div class="chat-header"><div><span class="eyebrow">Assistant</span><h1>AI Chat</h1></div><button class="ghost-button" id="new-chat">+ New chat</button></div>
+        <div class="chat-layout">
+          <aside class="chat-sidebar" id="chat-list"></aside>
+          <div class="chat-panel">
+            <div class="messages" id="messages"><div class="empty-state">Ask SEARCH AI anything.</div></div>
+            <form class="chat-input" id="chat-form">
+              <textarea name="message" rows="1" placeholder="Message SEARCH AI..." aria-label="Message"></textarea>
+              <button type="button" id="mic-button" aria-label="Record voice">●</button>
+              <button type="button" id="speak-button" aria-label="Read response aloud">♪</button>
+              <button type="submit" aria-label="Send">↑</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="music-view"><div class="page-heading"><div><span class="eyebrow">Audio</span><h1>Music</h1></div></div><form class="search-box compact" id="music-form"><input name="q" placeholder="Artist or song"><button type="submit">↗</button></form><div class="results-grid" id="music-results"></div></section>
+      <section class="view" id="movies-view"><div class="page-heading"><div><span class="eyebrow">Cinema</span><h1>Movies & Series</h1></div></div><form class="search-box compact" id="movies-form"><input name="q" placeholder="Movie, series or anime"><button type="submit">↗</button></form><div class="filters" id="movie-filters"><button class="filter active" data-category="movies">Movies</button><button class="filter" data-category="series">Series</button><button class="filter" data-category="anime">Anime</button></div><div class="results-grid" id="movie-results"></div></section>
+      <section class="view" id="history-view"><div class="page-heading"><div><span class="eyebrow">Your activity</span><h1>History</h1></div></div><div class="history-list" id="history-list"></div></section>
+      <section class="view" id="profile-view"><div class="page-heading"><div><span class="eyebrow">Account</span><h1>Profile</h1></div></div><div class="profile-card"><div class="avatar">S</div><div><h2 id="profile-name">Guest</h2><p id="profile-stats">0 searches</p></div></div></section>
+    </main>
+
+    <nav class="bottom-nav" id="bottom-nav">
+      <button class="active" data-view="home"><span>⌂</span><small>Home</small></button>
+      <button data-view="search"><span>⌕</span><small>Search</small></button>
+      <button data-view="chat"><span>◌</span><small>AI Chat</small></button>
+      <button data-view="music"><span>♫</span><small>Music</small></button>
+      <button data-view="movies"><span>▣</span><small>Movies</small></button>
+      <button data-view="history"><span>◷</span><small>History</small></button>
+      <button data-view="profile"><span>◎</span><small>Profile</small></button>
+    </nav>
+  </div>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
